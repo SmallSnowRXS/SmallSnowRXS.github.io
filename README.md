@@ -1,1 +1,1 @@
-# SmallSnowRXS.github.io
+借助 AI 帮忙搞了一个个人主页。
