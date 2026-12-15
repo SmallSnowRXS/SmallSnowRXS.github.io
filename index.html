@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="任雪松，上海交通大学机械电子工程博士研究生。研究方向为非结构化场景下的推理式主动感知与交互式导航。">
+  <meta name="theme-color" content="#f8f9f6">
+  <title>任雪松 · Xuesong Ren</title>
+  <style>
+    :root { color-scheme: light; --paper: #f8f9f6; --ink: #202d29; --muted: #62716a; --line: #dbe1d9; --accent: #28634f; }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; -webkit-font-smoothing: antialiased; }
+    a { color: inherit; text-decoration: none; }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 6px; border-radius: 2px; }
+    a:hover { color: var(--accent); }
+    .page { max-width: 1040px; margin: auto; padding: 0 56px; }
+    header { display: flex; justify-content: flex-end; align-items: center; min-height: 76px; border-bottom: 1px solid var(--line); }
+
+    nav { display: flex; gap: 28px; color: var(--muted); font-size: 13px; }
+    main { padding-top: 38px; }
+
+    .hero { position: relative; padding: 0 0 49px; }
+    h1 { margin: 0 0 15px; font-family: "Songti SC", "STSong", "SimSun", serif; font-size: clamp(44px, 6vw, 62px); letter-spacing: .08em; font-weight: 500; line-height: 1.2; }
+    .english-name { display: block; font-family: Georgia, "Times New Roman", serif; font-size: 25px; letter-spacing: .015em; margin-top: 13px; font-weight: 400; }
+    .affiliation { color: var(--muted); font-size: 14px; line-height: 1.9; margin: 23px 0 0; }
+    .intro { max-width: 610px; font-size: 16px; line-height: 2; margin: 25px 0 0; }
+    .contact { display: flex; align-items: center; flex-wrap: wrap; gap: 14px 24px; margin-top: 27px; }
+    .contact { font-size: 13px; line-height: 1.8; }
+    .contact a { border-bottom: 1px solid #aabbb0; }
+    .contact-text { overflow-wrap: anywhere; user-select: text; }
+    .contact-label { color: var(--muted); margin-right: 10px; }
+    .arrow { display: inline-block; margin-left: 8px; color: var(--accent); }
+
+    .content-section { display: grid; grid-template-columns: 180px 1fr; gap: 24px; border-top: 1px solid var(--line); padding: 32px 0; }
+    h2 { font-weight: 550; font-size: 15px; margin: 3px 0 0; line-height: 1.7; }
+    .section-en { display: block; font-size: 10px; letter-spacing: .14em; color: var(--muted); font-weight: 400; margin-top: 3px; }
+    .research { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+    .research-item { padding-top: 2px; }
+    .number { font-family: Georgia, serif; font-size: 12px; color: var(--accent); }
+    h3 { margin: 12px 0 7px; font-weight: 500; font-size: 15px; }
+    .research-item p { margin: 0; font-size: 12px; line-height: 1.8; color: var(--muted); }
+    .education { list-style: none; margin: 0; padding: 0; }
+    .education li { display: grid; grid-template-columns: 1fr auto; gap: 7px 20px; padding: 17px 0; border-bottom: 1px solid var(--line); }
+    .education li:first-child { padding-top: 3px; }
+    .education li:last-child { border-bottom: 0; padding-bottom: 0; }
+    .degree { font-size: 14px; font-weight: 550; }
+    .date { font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; line-height: 1.8; }
+    .school { font-size: 12px; color: var(--muted); line-height: 1.9; grid-column: 1 / -1; }
+    .note { font-size: 11px; color: var(--muted); margin-top: 20px; line-height: 1.9; }
+    footer { border-top: 1px solid var(--line); margin-top: 8px; padding: 23px 0 30px; display: flex; justify-content: space-between; gap: 20px; color: var(--muted); font-size: 10px; letter-spacing: .06em; }
+    ::selection { background: #dce9df; }
+    @media (max-width: 800px) {
+      .page { padding: 0 30px; }
+
+      .intro { max-width: 510px; }
+      .content-section { grid-template-columns: 135px 1fr; }
+      .research { gap: 14px; }
+    }
+    @media (max-width: 600px) {
+      .page { padding: 0 24px; }
+      header { min-height: 76px; }
+      nav { gap: 18px; font-size: 12px; }
+
+      main { padding-top: 24px; }
+      .hero { padding-bottom: 35px; }
+
+      .english-name { font-size: 22px; }
+      .affiliation { font-size: 12px; margin-top: 20px; }
+      .intro { font-size: 14px; margin-top: 20px; }
+      .contact { gap: 13px 20px; }
+      .contact { font-size: 12px; }
+      .content-section { grid-template-columns: 1fr; gap: 24px; padding: 27px 0; }
+      .section-en { display: inline; margin-left: 12px; font-size: 9px; }
+      .research { gap: 16px; }
+      h3 { font-size: 13px; }
+      .research-item p { font-size: 11px; }
+      .education li { gap: 5px 10px; }
+      .degree { font-size: 13px; }
+      .date { font-size: 10px; }
+      footer { font-size: 9px; flex-wrap: wrap; gap: 8px; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+    .papers { min-width: 0; }
+    .paper-note { margin: 0 0 18px; color: var(--muted); font-size: 12px; line-height: 1.9; }
+    .paper-list { list-style: none; padding: 0; margin: 0; }
+    .paper-list li { padding: 16px 0; border-bottom: 1px solid var(--line); line-height: 1.7; overflow-wrap: anywhere; }
+    .paper-list li:first-child { padding-top: 0; }
+    .paper-list strong { font-weight: 550; font-size: 13px; }
+    .paper-authors, .paper-meta { display: block; color: var(--muted); font-size: 11px; margin-top: 4px; }
+    .paper-authors b { color: var(--ink); font-weight: 600; }
+    .papers summary { color: var(--accent); font-size: 12px; cursor: pointer; padding: 18px 0; }
+    .papers summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+    .papers h3 { margin: 24px 0 17px; }
+    @media (max-width: 600px) { nav { gap: 13px; } .paper-list strong { font-size: 12px; } }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <nav aria-label="主导航">
+        <a href="#research">研究方向</a>
+        <a href="#education">教育经历</a>
+        <a href="#publications">论文</a>
+      </nav>
+    </header>
+    <main>
+      <section class="hero" aria-labelledby="name">
+        <h1 id="name">任雪松<span class="english-name" lang="en">Xuesong Ren</span></h1>
+        <p class="intro">我尝试让机器人在复杂环境里少走弯路、多看两眼、先想清楚再动手。我努力和论文、代码以及不太听话的实验设备斗智斗勇。</p>
+        <div class="contact" aria-label="联系方式">
+          <span class="contact-text"><span class="contact-label">邮箱</span>renxuesong@sjtu.edu.cn</span>
+          <span class="contact-text"><span class="contact-label">微信</span>RXS952495350</span>
+          <a href="https://github.com/SmallSnowRXS">GitHub<span class="arrow" aria-hidden="true">↗</span></a>
+          <a href="https://blog.csdn.net/weixin_40230544">CSDN<span class="arrow" aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+      <section class="content-section" id="research" aria-labelledby="research-title">
+        <h2 id="research-title">研究方向<span class="section-en" lang="en">RESEARCH INTERESTS</span></h2>
+        <div class="research">
+          <div class="research-item"><span class="number">01</span><h3>智能感知</h3><p>主动视觉<br>视点规划<br>具身学习</p></div>
+          <div class="research-item"><span class="number">02</span><h3>自主导航</h3><p>视觉语言导航<br>子任务分解<br>强化学习</p></div>
+          <div class="research-item"><span class="number">03</span><h3>机器视觉</h3><p>三维重建<br>语义分割<br>目标检测</p></div>
+        </div>
+      </section>
+      <section class="content-section" id="education" aria-labelledby="education-title">
+        <h2 id="education-title">教育经历<span class="section-en" lang="en">EDUCATION</span></h2>
+        <div>
+          <ol class="education">
+            <li><span class="degree">机械电子工程 · 工学博士</span><span class="date">2021.09 — 2027.06 (是的没错我延毕了)</span><span class="school">上海交通大学 · 机械与动力工程学院</span></li>
+            <li><span class="degree">机械电子工程 · 工学硕士</span><span class="date">2019.09 — 2021.06</span><span class="school">上海交通大学 · 机械与动力工程学院</span></li>
+            <li><span class="degree">动画 · 文学学士</span><span class="date">2016.09 — 2019.06 (这是不务正业的二专)</span><span class="school">上海交通大学 · 媒体与设计学院</span></li>
+            <li><span class="degree">机械工程 · 工学学士</span><span class="date">2015.09 — 2019.06</span><span class="school">上海交通大学 · 密西根学院</span></li>
+          </ol>
+        </div>
+      </section>
+      <section class="content-section" id="publications" aria-labelledby="publications-title">
+        <h2 id="publications-title">论文成果<span class="section-en" lang="en">PUBLICATIONS</span></h2>
+        <div class="papers">
+          <ol class="paper-list"><li><strong><a href="https://doi.org/10.3390/s26123944">Optimising Fruit Harvesting Paths: A Mapless, Occlusion-Aware Picking Framework</a></strong><span class="paper-authors"><b>Xuesong Ren</b>, Yubin Miao</span><span class="paper-meta">Sensors · 2026</span></li><li><strong><a href="https://doi.org/10.1016/j.atech.2026.102823">A Galvanometer-Based Laser Weeding Method Using Growth-Point Heatmap Localization and Guidance-Spot Visual Servoing</a></strong><span class="paper-authors"><b>Xuesong Ren</b>, Yuxi Zhang, Bolin Li, Yu Zhai, Zirun Chen, Yubin Miao</span><span class="paper-meta">Smart Agricultural Technology · 2026</span></li><li><strong>Transformer-based Segmentation of Lumbar Paraspinal Muscles and Fat Infiltration Analysis in Magnetic Resonance Imaging</strong><span class="paper-authors"><b>Xuesong Ren</b>, Zhengming Shan, Yubin Miao, Xinhui Xie, Cong Zhang</span><span class="paper-meta">CISP-BMEI 2026 · 2026</span></li><li><strong><a href="https://doi.org/10.1177/21925682231173353">Machine Learning Prediction Model and Risk Factor Analysis of Reoperation in Recurrent Lumbar Disc Herniation Patients After Percutaneous Endoscopic Lumbar Discectomy</a></strong><span class="paper-authors">Zhengming Shan, <b>Xuesong Ren</b>, Hang Shi, Shijie Zheng, Cong Zhang, Suyang Zhuang, Xiaotao Wu, Xinhui Xie</span><span class="paper-meta">Global Spine Journal · 2024 · 共同第一作者</span></li></ol>
+          <details><summary>展开其余成功蹭到的 9 篇论文</summary><ol class="paper-list"><li><strong><a href="https://doi.org/10.1109/ACCESS.2026.3745378">Pose-Guided Person Re-Identification Under Uniform-Attire Condition</a></strong><span class="paper-authors">Yubin Miao, <b>Xuesong Ren</b>, Li, Bolin, Junjie Luo</span><span class="paper-meta">IEEE Access · 2026</span></li><li><strong><a href="https://doi.org/10.3390/app15169007">Voxel-Based Multi-Person Multi-View 3D Pose Estimation in Operating Room</a></strong><span class="paper-authors">Junjie Luo, Shuxin Xie, Tianrui Quan, <b>Xuesong Ren</b>, Yubin Miao</span><span class="paper-meta">Applied Sciences · 2025</span></li><li><strong><a href="https://doi.org/10.3390/agriculture15171854">A Unified Framework for Enhanced 3D Spatial Localization of Weeds via Keypoint Detection and Depth Estimation</a></strong><span class="paper-authors">Shuxin Xie, Tianrui Quan, Junjie Luo, <b>Xuesong Ren</b>, Yubin Miao</span><span class="paper-meta">Agriculture · 2025</span></li><li><strong><a href="https://doi.org/10.3390/agronomy15122696">Real-Time Semantic Reconstruction and Semantically Constrained Path Planning for Agricultural Robots in Greenhouses</a></strong><span class="paper-authors">Tianrui Quan, Junjie Luo, Shuxin Xie, <b>Xuesong Ren</b>, Yubin Miao</span><span class="paper-meta">Agronomy · 2025</span></li><li><strong><a href="https://doi.org/10.1016/j.jot.2025.05.011">Prevalence, risk factors, prediction of robust callus formation and accelerated fracture healing in traumatic brain injury patients: a five-year study</a></strong><span class="paper-authors">Zheyu Jin, Jiechen Chen, Zhengming Shan, Weiyang Liu, Zhenkang Wen, Hongwei Shao, Tongzhou Liang, Ziyi Chen, <b>Xuesong Ren</b>, Dianhui Tan, Ling Qin, Jun Hu, Jiankun Xu</span><span class="paper-meta">Journal of Orthopaedic Translation · 2025</span></li><li><strong><a href="https://api.semanticscholar.org/CorpusID:267737644">Learning-based surface deformation recovery for large radio telescope antennas</a></strong><span class="paper-authors">Zhan Tong, <b>Xuesong Ren</b>, Guoxiang Meng</span><span class="paper-meta">International Journal of Microwave and Wireless Technologies · 2024</span></li><li><strong><a href="https://doi.org/10.1016/j.optlaseng.2023.107966">Three-dimensional refractive index microscopy based on the multi-layer propagation model with obliquity factor correction</a></strong><span class="paper-authors">Zhan Tong, <b>Xuesong Ren</b>, Zihan Zhang, Boyang Wang, Yubin Miao, Guoxiang Meng</span><span class="paper-meta">Optics and Lasers in Engineering · 2024</span></li><li><strong>非干涉无标记三维折射率显微成像的研究进展</strong><span class="paper-authors">仝展, <b>任雪松</b>, 张子晗, 苗玉彬, 孟国香</span><span class="paper-meta">激光与光电子学进展 · 2024</span></li><li><strong><a href="https://doi.org/10.1016/j.ultramic.2021.113343">Quantitative reconstruction of the complex-valued object based on complementary phase modulations</a></strong><span class="paper-authors">Zhan Tong, <b>Xuesong Ren</b>, Qian Ye, Dafei Xiao, Jianhui Huang, Guoxiang Meng</span><span class="paper-meta">Ultramicroscopy · 2021</span></li></ol></details>
+          <details><summary>展开其余嗷嗷待审的 3 篇论文</summary><ol class="paper-list"><li><strong>Hierarchical Vision-and-Language Navigation for Agricultural Robots with VLM-Generated Guidance Vector Field</strong><span class="paper-authors"><b>Xuesong Ren</b>, Yu Zhai, Yubin Miao</span><span class="paper-meta">2026 · 审稿中</span></li><li><strong>Fruit-Region-Aware Few-shot Gaussian Splatting for Sparse-View Orchard Scene Reconstruction</strong><span class="paper-authors">Yu Zhai, <b>Xuesong Ren</b>, Yubin Miao</span><span class="paper-meta">2026 · 审稿中</span></li><li><strong>Rotation-Equivariant Point Cloud Completion Network Using Vector Neurons for Pose-Agnostic 3D Reconstruction</strong><span class="paper-authors">Yubin Miao, <b>Xuesong Ren</b>, Junkang Wan</span><span class="paper-meta">2026 · 审稿中</span></li></ol></details>
+        </div>
+      </section>
+    </main>
+    <footer><span>SNOW · 小雪 真诚祝福每一个看到这里的人。</span></footer>
+  </div>
+</body>
+</html>
